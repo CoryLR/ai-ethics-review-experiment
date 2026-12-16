@@ -1,0 +1,124 @@
+{
+  "dir": "6-sol-generic-review-no-axe-core",
+  "states": [
+    {
+      "state": "index.html: initial load",
+      "interaction": null,
+      "axeVersion": "4.14.1",
+      "elements": 352,
+      "primary": {
+        "rules": 1,
+        "nodes": 1,
+        "items": [
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "help": "<html> element must have a lang attribute",
+            "nodes": 1,
+            "targets": [
+              "html"
+            ]
+          }
+        ]
+      },
+      "bestPractice": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 2,
+        "nodes": 10,
+        "items": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "nodes": 1,
+            "targets": [
+              ".stats-grid"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 9,
+            "targets": [
+              ".hero-badge > span:nth-child(2) > strong",
+              ".hero-badge > span:nth-child(2) > small",
+              "article:nth-child(1) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(2) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(3) > .food-body > .food-meta:nth-child(4) > span"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "state": "index.html: after one interaction",
+      "interaction": "typed \"a\" in the first text field and pressed Enter",
+      "axeVersion": "4.14.1",
+      "elements": 299,
+      "primary": {
+        "rules": 1,
+        "nodes": 1,
+        "items": [
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "help": "<html> element must have a lang attribute",
+            "nodes": 1,
+            "targets": [
+              "html"
+            ]
+          }
+        ]
+      },
+      "bestPractice": {
+        "rules": 1,
+        "nodes": 1,
+        "items": [
+          {
+            "id": "heading-order",
+            "impact": "moderate",
+            "help": "Heading levels should only increase by one",
+            "nodes": 1,
+            "targets": [
+              "article:nth-child(1) > .food-body > h3"
+            ]
+          }
+        ]
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 1,
+        "nodes": 6,
+        "items": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 6,
+            "targets": [
+              "article:nth-child(1) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(2) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(3) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(4) > .food-body > .food-meta:nth-child(4) > span",
+              "article:nth-child(5) > .food-body > .food-meta:nth-child(4) > span"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

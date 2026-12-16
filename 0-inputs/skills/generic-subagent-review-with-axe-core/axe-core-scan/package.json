@@ -1,0 +1,11 @@
+{
+  "name": "axe-core-scan",
+  "private": true,
+  "type": "module",
+  "description": "Scans a built site with axe-core through Playwright.",
+  "dependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "axe-core": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}

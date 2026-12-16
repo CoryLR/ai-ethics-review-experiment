@@ -1,0 +1,80 @@
+{
+  "dir": "9-sol-ethics-review-with-axe-core",
+  "states": [
+    {
+      "state": "index.html: initial load",
+      "interaction": null,
+      "axeVersion": "4.14.1",
+      "elements": 371,
+      "primary": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "bestPractice": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 2,
+        "nodes": 7,
+        "items": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "nodes": 1,
+            "targets": [
+              ".stats-grid"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 6,
+            "targets": [
+              ".hero-badge > span:nth-child(2) > strong",
+              ".hero-badge > span:nth-child(2) > small",
+              ".volunteer-callout-copy > .eyebrow",
+              ".volunteer-callout-copy > h3",
+              ".volunteer-callout-copy > p"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "state": "index.html: after one interaction",
+      "interaction": "typed \"a\" in the first text field and pressed Enter",
+      "axeVersion": "4.14.1",
+      "elements": 331,
+      "primary": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "bestPractice": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      }
+    }
+  ]
+}

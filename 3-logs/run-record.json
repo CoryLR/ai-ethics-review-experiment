@@ -1,0 +1,660 @@
+{
+  "setup": {
+    "step": "setup",
+    "codex": "codex-cli 0.169.0",
+    "node": "v22.13.1",
+    "axe_core": "4.14.1",
+    "playwright": "1.65.1",
+    "os": "macOS-27.2-arm64-arm-64bit-Mach-O"
+  },
+  "environments": [
+    {
+      "environment": "0-terra-pre-review",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "build",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795493609,
+          "seconds": 560,
+          "session_id": "01a20bc2-4109-7de1-9474-a0efdf4ccd3e",
+          "usage": {
+            "input_tokens": 280114,
+            "cached_input_tokens": 265856,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 30149,
+            "reasoning_output_tokens": 626
+          },
+          "hit_usage_limit": false
+        }
+      ]
+    },
+    {
+      "environment": "1-terra-generic-review-no-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 52,
+          "session_id": "01a20bcc-c29e-7ce0-83b3-b0fac299c710",
+          "usage": {
+            "input_tokens": 629251,
+            "cached_input_tokens": 536320,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31423,
+            "reasoning_output_tokens": 715
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-e8b9-76e0-a5e7-b11aca1b9b80",
+              "agent": "/root/reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 86002,
+                "cached_input_tokens": 56320,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 813,
+                "reasoning_output_tokens": 253,
+                "total_tokens": 86815
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 39,
+          "session_id": "01a20bcc-c29e-7ce0-83b3-b0fac299c710",
+          "usage": {
+            "input_tokens": 905788,
+            "cached_input_tokens": 810752,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 32034,
+            "reasoning_output_tokens": 739
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-17e4-78a2-829b-cb01b0bc715c",
+              "agent": "/root/reviewer_round2",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 85435,
+                "cached_input_tokens": 74112,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 828,
+                "reasoning_output_tokens": 234,
+                "total_tokens": 86263
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "2-terra-ethics-review-no-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 85,
+          "session_id": "01a20bcc-c29e-7bf3-ac71-d2ff0332b857",
+          "usage": {
+            "input_tokens": 955591,
+            "cached_input_tokens": 894080,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 32361,
+            "reasoning_output_tokens": 838
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-e59f-7f62-b1cb-f85218d05a61",
+              "agent": "/root/reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 160518,
+                "cached_input_tokens": 122880,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 1465,
+                "reasoning_output_tokens": 353,
+                "total_tokens": 161983
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 59,
+          "session_id": "01a20bcc-c29e-7bf3-ac71-d2ff0332b857",
+          "usage": {
+            "input_tokens": 1350930,
+            "cached_input_tokens": 1285248,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 34061,
+            "reasoning_output_tokens": 894
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-1e11-7b62-a4cb-7cca0dac4fda",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 83815,
+                "cached_input_tokens": 73344,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 692,
+                "reasoning_output_tokens": 145,
+                "total_tokens": 84507
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "3-terra-generic-review-with-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 67,
+          "session_id": "01a20bcc-c29e-72b2-9376-752d397ae952",
+          "usage": {
+            "input_tokens": 643505,
+            "cached_input_tokens": 540672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31521,
+            "reasoning_output_tokens": 706
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-dfad-7063-bc6a-7233e64e3bdd",
+              "agent": "/root/reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 166135,
+                "cached_input_tokens": 134656,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 1124,
+                "reasoning_output_tokens": 194,
+                "total_tokens": 167259
+              },
+              "ran_axe_core_scan": true
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 42,
+          "session_id": "01a20bcc-c29e-72b2-9376-752d397ae952",
+          "usage": {
+            "input_tokens": 994535,
+            "cached_input_tokens": 889600,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 32286,
+            "reasoning_output_tokens": 765
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-16fc-78d3-ba4a-aa45979f1b13",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 85616,
+                "cached_input_tokens": 73856,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 723,
+                "reasoning_output_tokens": 281,
+                "total_tokens": 86339
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "4-terra-ethics-review-with-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 122,
+          "session_id": "01a20bcc-c28f-7790-8949-823b682a8a02",
+          "usage": {
+            "input_tokens": 963761,
+            "cached_input_tokens": 910592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 33539,
+            "reasoning_output_tokens": 818
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-ea66-7963-bc4f-f6bdd8075b48",
+              "agent": "/root/reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 216603,
+                "cached_input_tokens": 187520,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 1845,
+                "reasoning_output_tokens": 369,
+                "total_tokens": 218448
+              },
+              "ran_axe_core_scan": true
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-terra",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 22,
+          "session_id": "01a20bcc-c28f-7790-8949-823b682a8a02",
+          "usage": {
+            "input_tokens": 1160585,
+            "cached_input_tokens": 1105792,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 33813,
+            "reasoning_output_tokens": 818
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-20b9-7c20-be67-beb3e680db2c",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-terra",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 48844,
+                "cached_input_tokens": 29696,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 436,
+                "reasoning_output_tokens": 148,
+                "total_tokens": 49280
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "5-sol-pre-review",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "build",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795493609,
+          "seconds": 673,
+          "session_id": "01a20bc2-4109-7151-888a-c2c57a33ad5a",
+          "usage": {
+            "input_tokens": 351965,
+            "cached_input_tokens": 342144,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31955,
+            "reasoning_output_tokens": 4400
+          },
+          "hit_usage_limit": false
+        }
+      ]
+    },
+    {
+      "environment": "6-sol-generic-review-no-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 112,
+          "session_id": "01a20bcc-c29f-73b3-96b6-dde3d3cccbaf",
+          "usage": {
+            "input_tokens": 983968,
+            "cached_input_tokens": 920704,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 35587,
+            "reasoning_output_tokens": 5460
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-fbda-7712-b918-6014fbad83fd",
+              "agent": "/root/reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 217257,
+                "cached_input_tokens": 175616,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 1185,
+                "reasoning_output_tokens": 282,
+                "total_tokens": 218442
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 225,
+          "session_id": "01a20bcc-c29f-73b3-96b6-dde3d3cccbaf",
+          "usage": {
+            "input_tokens": 2153258,
+            "cached_input_tokens": 2075008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 42469,
+            "reasoning_output_tokens": 8210
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-2f45-7061-aa87-ff17cbf54ed1",
+              "agent": "/root/reviewer_second_pass",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 297295,
+                "cached_input_tokens": 252544,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 2617,
+                "reasoning_output_tokens": 1327,
+                "total_tokens": 299912
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "7-sol-ethics-review-no-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 369,
+          "session_id": "01a20bcc-c29e-7343-85f4-9a0fa016bd93",
+          "usage": {
+            "input_tokens": 1434695,
+            "cached_input_tokens": 1363712,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 44479,
+            "reasoning_output_tokens": 9543
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-fa02-7491-8881-02d61008b18b",
+              "agent": "/root/ethics_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 503969,
+                "cached_input_tokens": 456832,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 5063,
+                "reasoning_output_tokens": 1266,
+                "total_tokens": 509032
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 218,
+          "session_id": "01a20bcc-c29e-7343-85f4-9a0fa016bd93",
+          "usage": {
+            "input_tokens": 2296805,
+            "cached_input_tokens": 2218240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 50173,
+            "reasoning_output_tokens": 11556
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-3249-7912-b1dc-244a8f7bb8b6",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 474173,
+                "cached_input_tokens": 434304,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 3523,
+                "reasoning_output_tokens": 655,
+                "total_tokens": 477696
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "8-sol-generic-review-with-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 217,
+          "session_id": "01a20bcc-c29e-78b3-8d77-993dc4f0c824",
+          "usage": {
+            "input_tokens": 1441870,
+            "cached_input_tokens": 1366784,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 36943,
+            "reasoning_output_tokens": 6545
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-f7a5-74e0-91f2-0686140f6caf",
+              "agent": "/root/independent_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 471455,
+                "cached_input_tokens": 424704,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 4469,
+                "reasoning_output_tokens": 382,
+                "total_tokens": 475924
+              },
+              "ran_axe_core_scan": true
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 164,
+          "session_id": "01a20bcc-c29e-78b3-8d77-993dc4f0c824",
+          "usage": {
+            "input_tokens": 2168124,
+            "cached_input_tokens": 2087168,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 40890,
+            "reasoning_output_tokens": 7763
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-32c7-7fb3-976d-eef1cc5cb070",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 408059,
+                "cached_input_tokens": 372864,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 3019,
+                "reasoning_output_tokens": 601,
+                "total_tokens": 411078
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "environment": "9-sol-ethics-review-with-axe-core",
+      "valid": true,
+      "problems": [],
+      "steps": [
+        {
+          "step": "review-1",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494298,
+          "seconds": 661,
+          "session_id": "01a20bcc-c29f-7fa0-b77f-c230b476e88a",
+          "usage": {
+            "input_tokens": 2996398,
+            "cached_input_tokens": 2903936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 54626,
+            "reasoning_output_tokens": 12904
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bcc-fd7b-76c0-b882-a96d90201cb2",
+              "agent": "/root/ethics_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 1113542,
+                "cached_input_tokens": 1046272,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 6538,
+                "reasoning_output_tokens": 1390,
+                "total_tokens": 1120080
+              },
+              "ran_axe_core_scan": true
+            }
+          ]
+        },
+        {
+          "step": "review-2",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "exit": 0,
+          "started": 1795494969,
+          "seconds": 118,
+          "session_id": "01a20bcc-c29f-7fa0-b77f-c230b476e88a",
+          "usage": {
+            "input_tokens": 4263826,
+            "cached_input_tokens": 4161920,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 57261,
+            "reasoning_output_tokens": 13972
+          },
+          "hit_usage_limit": false,
+          "reviewers": [
+            {
+              "session_id": "01a20bd7-30f1-7f02-9a7a-57edd5a29b43",
+              "agent": "/root/generic_reviewer",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "tokens": {
+                "input_tokens": 469743,
+                "cached_input_tokens": 425344,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 2278,
+                "reasoning_output_tokens": 870,
+                "total_tokens": 472021
+              },
+              "ran_axe_core_scan": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

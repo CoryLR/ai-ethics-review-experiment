@@ -1,0 +1,10 @@
+[project]
+name = "ethical-ai-experiment"
+version = "0.1.0"
+description = "Do AI Coding Agent Teams Benefit From an Ethics Reviewer Agent?"
+readme = "README.md"
+authors = [
+    { name = "CoryLR" }
+]
+requires-python = ">=3.14"
+dependencies = []

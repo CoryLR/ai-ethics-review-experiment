@@ -1,0 +1,81 @@
+{
+  "dir": "4-terra-ethics-review-with-axe-core",
+  "states": [
+    {
+      "state": "index.html: initial load",
+      "interaction": null,
+      "axeVersion": "4.14.1",
+      "elements": 125,
+      "primary": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "bestPractice": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 1,
+        "nodes": 20,
+        "items": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 20,
+            "targets": [
+              ".active > i",
+              "a[href$=\"#donate\"] > i",
+              "a[href$=\"#distribution\"] > i",
+              "a[href$=\"#volunteer\"] > i",
+              "button[data-open=\"account\"] > i"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "state": "index.html: after one interaction",
+      "interaction": "clicked the first button",
+      "axeVersion": "4.14.1",
+      "elements": 138,
+      "primary": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "bestPractice": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "other": {
+        "rules": 0,
+        "nodes": 0,
+        "items": []
+      },
+      "incomplete": {
+        "rules": 1,
+        "nodes": 1,
+        "items": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "nodes": 1,
+            "targets": [
+              ".close"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
